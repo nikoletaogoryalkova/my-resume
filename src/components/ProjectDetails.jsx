@@ -46,9 +46,6 @@ export default function ProjectDetails() {
     const [isOpen, setIsOpen] = useState(false);
     const [currentIndex, setCurrentIndex] = useState(0);
 
-    // const [touchStart, setTouchStart] = useState(0);
-    // const [touchEnd, setTouchEnd] = useState(0);
-
     if (!project) {
         return (
             <>
@@ -65,6 +62,7 @@ export default function ProjectDetails() {
     const handleClose = () => {
         setIsOpen(false);
     };
+
     // const handleNext = (e) => {
     //     e.stopPropagation();
     //     setCurrentIndex((currentIndex + 1) % project.images.length);
@@ -72,21 +70,6 @@ export default function ProjectDetails() {
     // const handlePrev = (e) => {
     //     e.stopPropagation();
     //     setCurrentIndex((currentIndex - 1 + project.images.length) % project.images.length);
-    // };
-
-    // const handleTouchStart = (e) => {
-    //     e.stopPropagation();
-    //     setTouchStart(e.touches[0].clientX);
-    // };
-
-    // const handleTouchEnd = (e) => {
-    //     setTouchEnd(e.changedTouches[0].clientX);
-    //     if (touchStart - touchEnd > 50) {
-    //         handleNext(e);
-    //     }
-    //     if (touchEnd - touchStart > 50) {
-    //         handlePrev(e);
-    //     }
     // };
 
     return (
@@ -126,6 +109,12 @@ export default function ProjectDetails() {
                         >
                             ✕
                         </span>
+                        {/* <span className="prev" onClick={handlePrev}>
+                            ❮
+                        </span>
+                        <span className="next" onClick={handleNext}>
+                            ❯
+                        </span> */}
 
                         <Swiper
                             modules={[Navigation, Pagination, Autoplay]}
