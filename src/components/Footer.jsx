@@ -10,7 +10,7 @@ export default function Footer() {
                 />
             </div>
             <div className="footer-text">
-                <p><strong>&copy; 2025 by Nikoleta Ogoryalkova</strong></p>
+                <p><strong>&copy; Nikoleta Ogoryalkova</strong></p>
             </div>
             <div className="social-media">
                 <a
