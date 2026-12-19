@@ -16,6 +16,7 @@ $color-yellow: #FFF2D4;
 $color-pink: #FFDFF7;
 // Sizes
 $spacing-md: 2rem;
+$spacing-lg: 3rem;
 $font-base: 1rem;
 
 // Responsive Design
@@ -190,11 +191,11 @@ body {
 }
 
 .projects {
-    padding: 6rem $spacing-md;
+    padding: $spacing-lg $spacing-md;
     text-align: center;
 
     .projects-heading {
-        margin-bottom: $spacing-md;
+        margin-bottom: $spacing-lg;
     }
 
     .projects-grid {
@@ -210,6 +211,7 @@ body {
         height: 300px;
         overflow: hidden;
         border-radius: 6px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 
         img {
             width: 100%;

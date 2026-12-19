@@ -154,11 +154,11 @@ body {
 }
 
 .projects {
-  padding: 6rem 2rem;
+  padding: 3rem 2rem;
   text-align: center;
 }
 .projects .projects-heading {
-  margin-bottom: 2rem;
+  margin-bottom: 3rem;
 }
 .projects .projects-grid {
   display: flex;
@@ -172,6 +172,7 @@ body {
   height: 300px;
   overflow: hidden;
   border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 .projects .projects-item img {
   width: 100%;
