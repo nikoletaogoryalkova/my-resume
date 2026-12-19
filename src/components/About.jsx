@@ -9,7 +9,7 @@ export default function About() {
          <h2>About</h2>
 
          <div className="about-text">
-            <p>I`m <strong>Nikoleta Ogoryalkova</strong>, a front-end developer with 5 years of experience</p>
+            <p>I`m <strong>Nikoleta Ogoryalkova</strong>, a Front-end UI Developer with 6 years of experience</p>
             <p>building responsive and user-friendly websites. My expertise includes <strong>HTML, CSS,</strong></p>
             <p>and preprocessors like <strong>Sass/Less.</strong> Recently, I expanded my skills with <strong>JavaScript</strong></p>
             <p>and started working with <strong>React</strong> to build dynamic interfaces and single-page applications.</p>

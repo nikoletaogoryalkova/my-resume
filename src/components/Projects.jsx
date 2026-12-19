@@ -16,7 +16,17 @@ export default function Projects() {
         {
             id: 3,
             title: 'PROJECT 03',
-            image: '/Project3.jpg',
+            image: '/Project3.png',
+        },
+        {
+            id: 4,
+            title: 'PROJECT 04',
+            image: '/Project4.png',
+        },
+        {
+            id: 5,
+            title: 'PROJECT 05',
+            image: '/Project5.jpg',
         },
     ];
 

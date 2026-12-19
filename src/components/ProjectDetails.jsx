@@ -29,7 +29,24 @@ const projectInfo = {
     },
     3: {
         title: 'PROJECT 03',
-        images: ['/Project3.jpg'],
+        images: ['/Project3-1.png', '/Project3-2.png',],
+        description: 'Tic-Tac-Toe is a classic two-player game where players take turns marking spaces in a 3×3 grid. The player who succeeds in placing three of their marks in a horizontal, vertical, or diagonal row wins the game. This project is a web-based implementation of Tic-Tac-Toe, allowing users to play against each other in real-time.',
+        links: [{ label: 'Live', url: 'https://tic-tac-toe-project-uql6.onrender.com/' },
+        { label: 'GitHub', url: 'https://github.com/nikoletaogoryalkova/TIC-TAC-TOE-Project' },],
+
+    },
+    4: {
+        title: 'PROJECT 04',
+        images: ['/Project4-1.png', '/Project4-2.png'],
+        description: 'Grasy – Digital Marketing Agency Websiten This project is a modern, accessible, and responsive landing page for a fictional digital marketing agency.',
+        links: [{ label: 'Live', url: 'https://task-grasy-digital-marketing-agency.onrender.com' },
+        { label: 'GitHub', url: 'https://github.com/nikoletaogoryalkova/Task-Grasy-Digital-Marketing-Agency' },],
+
+
+    },
+    5: {
+        title: 'PROJECT 05',
+        images: ['/Project5.jpg'],
         description: 'Coming soon...',
         links: [],
     },

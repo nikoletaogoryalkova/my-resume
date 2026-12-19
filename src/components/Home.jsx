@@ -38,7 +38,7 @@ export default function Home() {
                         alt="vector-pink" />
 
                     <h1>Nikoleta Ogoryalkova</h1>
-                    <p>Welcome to my online CV! I specialize in web</p>
+                    <p>Welcome to my Portfolio! I specialize in web</p>
                     <p> development and have a passion for creating unique</p>
                     <p>  and innovative digital experiences.</p>
                     <p>  Let`s work together to bring your vision to life.</p>
