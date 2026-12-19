@@ -740,6 +740,9 @@ footer {
         }
     }
 
+    .projects .projects-heading {
+     margin-bottom: 2rem;
+ }
     .projects-grid {
         flex-direction: column;
         align-items: center;
@@ -762,7 +765,7 @@ footer {
     }
 
     .contact {
-        padding: 1rem;
+        padding: 1.3rem;
 
         .contact-form {
             padding: $spacing-md 1rem;

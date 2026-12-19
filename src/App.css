@@ -633,6 +633,9 @@ footer .github-icon img:hover {
   .about .about-text {
     max-width: 100%;
   }
+  .projects .projects-heading {
+    margin-bottom: 2rem;
+  }
   .projects-grid {
     flex-direction: column;
     align-items: center;
@@ -654,7 +657,7 @@ footer .github-icon img:hover {
     text-align: left;
   }
   .contact {
-    padding: 1rem;
+    padding: 1.3rem;
   }
   .contact .contact-form {
     padding: 2rem 1rem;
