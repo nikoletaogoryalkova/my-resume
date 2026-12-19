@@ -127,7 +127,7 @@ body {
 }
 .home .profile-photo {
   flex: 1;
-  max-width: 350px;
+  max-width: 320px;
   height: auto;
   border-radius: 50%;
 }
@@ -246,7 +246,7 @@ body {
 .projects-details .project-links a {
   padding: 0.3rem 1rem;
   border: 2px solid #474747;
-  border-radius: 3px;
+  border-radius: 2px;
   color: #474747;
   text-decoration: none;
   transition: all 0.3s ease;
@@ -462,6 +462,7 @@ body {
   font-size: 1rem;
   cursor: pointer;
   transition: all 0.3s ease;
+  border-radius: 2px;
 }
 .contact .contact-form button:hover {
   background: #474747;
@@ -678,6 +679,9 @@ footer .github-icon img:hover {
   footer .email-icon,
   footer .github-icon {
     margin: 0.5rem;
+  }
+  footer p {
+    margin-top: 0;
   }
   .scroll-to-top {
     bottom: 1rem;

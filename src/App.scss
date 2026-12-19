@@ -160,7 +160,7 @@ body {
 
     .profile-photo {
         flex: 1;
-        max-width: 350px;
+        max-width: 320px;
         height: auto;
         border-radius: 50%;
     }
@@ -294,7 +294,7 @@ body {
         a {
             padding: 0.3rem 1rem;
             border: 2px solid $text-color;
-            border-radius: 3px;
+            border-radius: 2px;
             color: $text-color;
             text-decoration: none;
             transition: all 0.3s ease;
@@ -551,6 +551,7 @@ body {
             font-size: $font-base;
             cursor: pointer;
             transition: all 0.3s ease;
+            border-radius: 2px;
 
             &:hover {
                 background: $text-color;
@@ -790,6 +791,10 @@ footer {
         .email-icon,
         .github-icon {
             margin: 0.5rem;
+        }
+
+        p {
+            margin-top: 0;
         }
     }
 
